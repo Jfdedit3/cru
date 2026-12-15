@@ -1,0 +1,14 @@
+{
+  "homeUrl": "https://www.crunchyroll.com/",
+  "allowedDomains": [
+    "crunchyroll.com",
+    "accounts.google.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "ssl.gstatic.com"
+  ],
+  "window": {
+    "width": 1400,
+    "height": 900
+  }
+}
